@@ -13,7 +13,8 @@ This project models and implements an operational data mart that enforces transa
 
 ## Entity-Relationship Diagram
 
-![Airbnb Data Mart ERM](images/airbnb_erm_diagram.png)
+![Airbnb Data Mart ERM](images/air<img width="2991" height="1712" alt="Airbnb_Data_Mart_ERM" src="https://github.com/user-attachments/assets/23c1d536-d779-48fb-b1bc-7814f76ab761" />
+bnb_erm_diagram.png)
 
 ## Architecture & Schema Highlights
 
